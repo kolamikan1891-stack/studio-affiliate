@@ -1,0 +1,10 @@
+{
+  "name": "Studio Konten Affiliate",
+  "short_name": "Studio Affiliate",
+  "description": "Aplikasi AI Produksi Konten TikTok Affiliate & Prompt Google Flow",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "lang": "id"
+}
